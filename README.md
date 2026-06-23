@@ -29,5 +29,5 @@ I am a cybersecurity professional with experience in:
 
 ## Connect With Me
 
-- LinkedIn: Add your LinkedIn URL
-- Email: your email address
+- LinkedIn: https://www.linkedin.com/in/usman-musa-a19a32254
+- Email: umusa1848@gmail.com
